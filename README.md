@@ -25,7 +25,7 @@ I passionate with everything about Linux. I do homelabbing and self-host many se
     <td><a href="https://repo.siwakasen.web.id/addmoji?type=😎"><span id="count-😎">47</span></a></td>
     <td><a href="https://repo.siwakasen.web.id/addmoji?type=❤️"><span id="count-❤️">48</span></a></td>
     <td><a href="https://repo.siwakasen.web.id/addmoji?type=👋"><span id="count-👋">37</span></a></td>
-    <td><a href="https://repo.siwakasen.web.id/addmoji?type=👍"><span id="count-👍">46</span></a></td>
+    <td><a href="https://repo.siwakasen.web.id/addmoji?type=👍"><span id="count-👍">47</span></a></td>
     <td><a href="https://repo.siwakasen.web.id/addmoji?type=😁"><span id="count-😁">44</span></a></td>
     <td><a href="https://repo.siwakasen.web.id/addmoji?type=😅"><span id="count-😅">33</span></a></td>
     <td><a href="https://repo.siwakasen.web.id/addmoji?type=😜"><span id="count-😜">34</span></a></td>
