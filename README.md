@@ -30,7 +30,7 @@ I passionate with everything about Linux. I do homelabbing and self-host many se
     <td><a href="https://repo.siwakasen.web.id/addmoji?type=😅"><span id="count-😅">36</span></a></td>
     <td><a href="https://repo.siwakasen.web.id/addmoji?type=😜"><span id="count-😜">36</span></a></td>
     <td><a href="https://repo.siwakasen.web.id/addmoji?type=🤩"><span id="count-🤩">38</span></a></td>
-    <td><a href="https://repo.siwakasen.web.id/addmoji?type=🤯"><span id="count-🤯">60</span></a></td>
+    <td><a href="https://repo.siwakasen.web.id/addmoji?type=🤯"><span id="count-🤯">61</span></a></td>
   </tr>
 </table>
 
